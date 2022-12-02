@@ -1,3 +1,4 @@
+https://marketplace.visualstudio.com/items?itemName=AmazonEMR.emr-tools#amazon-emr-explorer
 Amazon EMR Serverless: https://aws.amazon.com/emr/serverless/
 Github Actions: https://github.com/features/actions
 
